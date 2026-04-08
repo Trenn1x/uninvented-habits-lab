@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Migratory Habits Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="./index.html">Migratory Habits Lab</a>
+      <nav>
+        <a class="nav-link active" href="./index.html">Studio</a>
+        <a class="nav-link" href="./about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Behavior Fiction Engine</p>
+        <h1>Invent habits as living species and watch them migrate through your day.</h1>
+        <p class="lede">
+          This lab turns your intentions into animated organisms with unique DNA. Each one
+          moves according to your local clock, creating a private ecosystem of future selves.
+        </p>
+      </section>
+
+      <section class="panel controls" aria-label="Create species">
+        <h2>Spawn a Habit Species</h2>
+        <p class="panel-copy">No two species can share the same DNA signature.</p>
+
+        <form id="habit-form">
+          <label for="habit-intent">What behavior are you trying to grow?</label>
+          <textarea
+            id="habit-intent"
+            name="habit-intent"
+            placeholder="Example: Put my phone in another room before deep work"
+            minlength="8"
+            maxlength="180"
+            required
+          ></textarea>
+
+          <div class="two-col">
+            <div>
+              <label for="habit-energy">How much energy does it need?</label>
+              <input id="habit-energy" type="range" min="1" max="10" value="6" />
+            </div>
+            <div>
+              <label for="habit-chaos">How unstable is your current routine?</label>
+              <input id="habit-chaos" type="range" min="1" max="10" value="4" />
+            </div>
+          </div>
+
+          <label for="habit-window">Best activation window</label>
+          <select id="habit-window" required>
+            <option value="dawn">Dawn (5am-9am)</option>
+            <option value="day">Midday (10am-3pm)</option>
+            <option value="dusk">Dusk (4pm-8pm)</option>
+            <option value="night">Night (9pm-1am)</option>
+          </select>
+
+          <button type="submit">Create Species</button>
+        </form>
+      </section>
+
+      <section class="panel simulation" aria-label="Simulation output">
+        <div class="sim-head">
+          <h2>Ecosystem Observatory</h2>
+          <p id="clock-state"></p>
+        </div>
+        <canvas id="habitat" width="960" height="560" aria-label="Animated habitat"></canvas>
+        <div class="legend">
+          <span><i class="dot now"></i>Current focus species</span>
+          <span><i class="dot drift"></i>Background migration paths</span>
+          <span><i class="dot pulse"></i>Circadian pulse events</span>
+        </div>
+      </section>
+
+      <section class="panel species-list" aria-label="Created species">
+        <div class="sim-head">
+          <h2>Species Archive</h2>
+          <button id="clear-all" class="ghost" type="button">Reset ecosystem</button>
+        </div>
+        <ul id="species-list"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Built as an experiment in speculative productivity design. Read the
+        <a href="./about.html">complete About page</a>.
+      </p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

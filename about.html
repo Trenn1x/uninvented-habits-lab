@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Migratory Habits Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="./index.html">Migratory Habits Lab</a>
+      <nav>
+        <a class="nav-link" href="./index.html">Studio</a>
+        <a class="nav-link active" href="./about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="about-layout">
+      <section class="hero about-hero">
+        <p class="eyebrow">About This Project</p>
+        <h1>The first habit tracker that behaves like wildlife management.</h1>
+        <p class="lede">
+          Migratory Habits Lab treats routines as living creatures with movement, fragility, and adaptation,
+          instead of checkboxes. It was designed to make behavior change feel less like bookkeeping and more
+          like ecological stewardship.
+        </p>
+      </section>
+
+      <section class="panel prose">
+        <h2>What It Is</h2>
+        <p>
+          Most habit tools assume behavior is static and linear. This project assumes the opposite: motivation
+          shifts, constraints mutate, and routines migrate. Every new habit becomes a generated species with a
+          DNA signature created from your intent text and context sliders. That species then moves through a
+          day-night simulation tied to your local time.
+        </p>
+        <p>
+          The result is a personal ecosystem where each species competes for attention and survives according to
+          circadian fit. You are not checking a box. You are curating a biome of future versions of yourself.
+        </p>
+      </section>
+
+      <section class="panel prose">
+        <h2>Design Principles</h2>
+        <ul>
+          <li><strong>Behavior as ecology:</strong> habits are interdependent populations, not isolated goals.</li>
+          <li><strong>Time-aware by default:</strong> each species has a preferred activation window.</li>
+          <li><strong>Visual memory:</strong> shapes, colors, and motion encode identity faster than plain text.</li>
+          <li><strong>Low-friction experimentation:</strong> generate, observe, prune, and regenerate quickly.</li>
+          <li><strong>Private-first:</strong> everything is stored in local browser storage only.</li>
+        </ul>
+      </section>
+
+      <section class="panel prose">
+        <h2>How Species DNA Works</h2>
+        <p>
+          A deterministic hash converts your intent sentence into a seeded pseudo-random stream. That stream sets
+          geometry (arms, wobble, orbit), chroma palette, pulse rate, and migration drift. Energy and chaos sliders
+          further affect amplitude and instability. The preferred time window shifts movement speed and pulse intensity
+          when the local clock enters its activation zone.
+        </p>
+        <p>
+          Because generation is deterministic, the same prompt always reproduces the same species. Small wording changes
+          create dramatically different organisms, which encourages reflective rephrasing of goals.
+        </p>
+      </section>
+
+      <section class="panel prose">
+        <h2>Accessibility & UX Notes</h2>
+        <ul>
+          <li>High-contrast text colors over layered gradients.</li>
+          <li>Clear labels and controls with keyboard support.</li>
+          <li>Responsive layout tested for narrow mobile widths and desktop canvases.</li>
+          <li>Motion is meaningful and tied to data, not decorative jitter.</li>
+          <li>Canvas output is supported by text-based species cards for redundant information access.</li>
+        </ul>
+      </section>
+
+      <section class="panel prose">
+        <h2>Roadmap</h2>
+        <p>
+          Planned extensions include species interaction rules (symbiosis/conflict), exportable ecosystem snapshots,
+          and collaborative habitats where teams compare behavioral climates without sharing private raw notes.
+        </p>
+      </section>
+
+      <section class="panel prose">
+        <h2>Built With</h2>
+        <ul>
+          <li>Vanilla HTML, CSS, and JavaScript</li>
+          <li>HTML Canvas for live simulation</li>
+          <li>LocalStorage for persistence</li>
+          <li>Seeded pseudo-random generators for deterministic species DNA</li>
+        </ul>
+      </section>
+
+      <section class="panel prose">
+        <h2>Try It</h2>
+        <p>
+          Return to the <a href="./index.html">Studio</a> and create at least three species with different activation
+          windows. Watch how each one behaves as the local clock changes. You will quickly see which behaviors are built
+          for your current rhythm and which ones need environmental support.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Created in 2026 as a speculative interface for future-self design.</p>
+    </footer>
+  </body>
+</html>
